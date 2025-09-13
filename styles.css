@@ -1,0 +1,331 @@
+/* style.css */
+body {
+    background-color: #ffffff;
+
+}
+
+/* adjusting logo design and format */ 
+#logo {
+  float: left;
+  position:fixed; /*will stay as is or fixed on the screen */
+  top:5px;
+  right:80%;
+  background-color: white;      /* box background */
+  padding: 8px 12px;            /* spacing inside */
+  border-radius: 8px;           /* rounded edges */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);  /* subtle shadow */
+}
+
+#logo img {
+  height: 30px;                 /* adjust logo size */
+  width: auto;
+  display: block;
+}
+
+#logo span {
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f4680;
+  margin-left: 8px;             /* spacing if text next to logo */
+}
+
+.navbar {
+  text-align: right;
+  font-family:'Georgia'; 
+  position:fixed; /*will stay as is or fixed on the screen */
+  top:30px;
+  left:80%;
+  color: transparent;              /* text color */
+  background-color: white;
+  padding: 10px 20px;         /* spacing around links */
+  border-radius: 8px;         /* rounded corners */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);  /* soft shadow */
+
+}
+
+.navbar a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ca9671;             /* change color on hover */
+}
+
+
+
+
+/* Bottom right text */
+.text-block {
+  text-align: center;
+  position: relative;
+  top:100px;
+  font-family: Cambria;
+  padding:10px;
+  font-size:40px;
+  color: white; /* text color */
+  text-shadow: 
+    -1px -1px 0 black,  
+     1px -1px 0 black,
+    -2px  2px 0 black,
+     1px  3px 0 black;
+  
+  z-index: -1; /*makes the layer go behind texts */
+  background-image: url('bg.jpg');
+
+  
+}
+
+
+h3 {
+    font-family: 'Gill Sans MT';
+    background-color: transparent;
+    text-align: center;
+    position: relative;
+    top: 50%;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    background-color: transparent;
+    z-index: -1; /*makes the layer go behind texts */
+     text-shadow: 
+    -1px -1px 0 black,  
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     1px  1px 0 black;
+}
+
+  
+
+
+div.A {
+  border: 1px solid black;
+  width: 300px;
+  length:200px;
+  float: left;
+  margin: 10px;
+  padding: 50px;
+  position:relative;
+  left: 15%;
+  top:100px;
+  text-align: center;
+  font-family: 'Gill Sans MT';
+  Font-size:18px;
+  background-color:rgba(187, 169, 153, 0.767);
+  z-index: -1; /*makes the layer go behind texts */
+  border: 1px solid black;
+  box-shadow: 0 0 17px rgba(0,0,0,0.6);
+
+}
+div.B {
+
+  border: 1px solid black;
+  width: 400px;
+  length:200px;
+  float: right;
+  margin: 10px;
+  padding: 50px;
+  position:relative; /*Nudging the text */
+  right: 10%; /*adjusting text */
+  top:100px; /*adjusting text */
+  text-align: center;
+  font-family:'Gill Sans MT';
+  Font-size: 20px;
+  background-color: rgba(187, 169, 153, 0.767);
+  z-index: -1;/*makes the layer go behind texts */
+  border: 1px solid black;
+  box-shadow: 0 0 17px rgba(0,0,0,0.6);
+
+}
+
+
+ div.C {
+  text-align: center;
+  background-color:trasnparent;
+  padding:10px;
+  position: relative; /*Nudging the text */
+  top:50px;  /*adjusting text */
+  left:10px;  /*adjusting text */
+ }
+ 
+ 
+
+
+
+
+div.D {
+  text-align: left;
+  border: 1px solid black;   /* outer div border */
+  width: 50%; /*adjusting the text position */
+  height: 50%; /*adjusting the text position */
+  float: left; /*adjusting the text position */ 
+  margin: 30px; /*adjusting the margin */
+  padding: 50px; /*adjusting the padding */
+  position: relative; /*Nudging the text */
+  top: 100px; /*adjusting text */
+  left: 20%; /*adjusting text */
+  z-index: 1; 
+  font-family: 'Gill Sans MT'; 
+  border:transparent;
+  font-size: 19px;
+  text-align: justify;
+  background-color: white;
+  font: rgb(230, 242, 250);
+   z-index:-1; /*makes the layer go behind texts */
+}
+
+div.E {
+  text-align: left;
+  border: transparent; /* outer div border */
+  width: 50%; /*adjusting the text position */
+  height: 50%;/*adjusting the text position */
+  float: left; /* makes the entire div class move to the left*/
+  margin: 30px;/*adjusting the margin */
+  padding: 50px;  /*adjusting the padding */
+  position: relative;  /*Nudging the text */
+  top: 200px;/*adjusting text */
+  left: 20%;/*adjusting text */
+  background-color: transparent;
+  z-index: 1; 
+  font-family:'Gill Sans MT';
+   background-color: white;
+   z-index:-1; /*makes the layer go behind texts */
+ 
+}
+
+div.E table {
+  width: 100%;
+  border-collapse: collapse; /* merge borders */
+}
+
+div.E th, 
+div.E td {
+  border: 2px solid rgb(20, 67, 88);   /* table cell borders */
+  padding: 10px;
+  text-align: left;
+}
+
+
+
+div.F {
+  text-align:left;
+  border: 1px solid black;
+  width: 50%;
+  height: 50%;      /* replace length */
+  float: left;
+  margin: 30px;
+  padding: 50px;
+  position: relative;
+  top:100px;
+  left: 20%;
+  background-color:Transparent;
+  z-index: -1; /*makes the layer go behind texts */
+  font-family:'Gill Sans MT';
+  font-size:19px;
+  border: 1px solid black;
+  box-shadow: 0 0 17px rgba(0,0,0,0.6);
+}
+
+h2 { 
+  color: rgb(26, 74, 163);
+}
+   
+
+div.G {
+
+  border: 1px solid rgb(31, 70, 128);
+  width: 300px;
+  height: 200px;               /* 'length' → 'height' */
+  float: left;                 /* keep them side by side */
+  position: relative;
+  top: 800px;
+  right: 900px;
+  margin: 10px;
+  padding: 40px;
+  text-align: left;
+  font-family: 'Gill Sans MT';
+  font-size: 18px;
+  color: rgb(0, 0, 0);
+  background-color: rgba(175, 207, 255, 0.767);
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.G a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.G a:hover {
+  color: #ffffff;             /* change color on hover */
+}
+
+div.H { 
+  border: 1px solid rgba(117, 94, 79, 0.521);
+  width: 300px;
+  height: 200px;               /* 'length' → 'height' */
+  float: right;                 /* align next to .G */
+  position: relative;
+  top: 490px;
+  right:800px;
+  margin: 10px;
+  padding: 40px;
+  text-align: left;
+  font-family: 'Gill Sans MT';
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+  background-color: rgba(175, 207, 255, 0.767);
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.H a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.H a:hover {
+  color: #ffffff;             /* change color on hover */
+}
+
+
+
+div.I {
+
+  border: 1px solid rgba(117, 94, 79, 0.521);
+  width: 400px;
+  height: 200px;               /* 'length' → 'height' */
+  float: right;                 /* align next to .G */
+  position: relative;
+  top: 200px;
+  left: 10%;
+  margin: 10px;
+  padding: 50px;
+  text-align: left;
+  font-family: 'Gill Sans MT';
+  font-size: 15px;
+  background-color: rgba(175, 207, 255, 0.767);
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.I a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.I a:hover {
+  color: #ffffff;             /* change color on hover */
+
+}

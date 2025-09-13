@@ -1,0 +1,257 @@
+/* second stylesheet for 2nd page */
+
+body {
+  Background-color: white;
+
+}
+#logo {
+  float: left;
+  position:fixed;
+  top:5px;
+  right:80%;
+  background-color: white;      /* box background */
+  padding: 8px 12px;            /* spacing inside */
+  border-radius: 8px;           /* rounded edges */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);  /* subtle shadow */
+}
+
+#logo img {
+  height: 30px;                 /* adjust logo size */
+  width: auto;
+  display: block;
+}
+
+#logo span {
+  font-family: 'Georgia', serif;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1f4680;
+  margin-left: 8px;             /* spacing if text next to logo */
+}
+
+.navbar {
+  text-align: right;
+  font-family:'Georgia';
+  position:fixed;
+  top:30px;
+  left:80%;
+  color: transparent;              /* text color */
+  background-color: white;
+  padding: 10px 20px;         /* spacing around links */
+  border-radius: 8px;         /* rounded corners */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);  /* soft shadow */
+
+}
+
+.navbar a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ca9671;             /* change color on hover */
+}
+h3 {
+  color:rgb(75, 60, 47);
+  font-size: 20px;
+}
+
+h6 {
+  color: white;
+  font-size: 20px;
+}
+
+div.text-block {
+  Float: left;
+  position: relative;
+  Top: 150px;
+  left: 20%;
+  color: white; /* text color */
+  font-size: 20px;
+  font-family: 'Gill Sans MT';
+  text-shadow: 
+    -1px -1px 0 black,  
+     1px -1px 0 black,
+    -1px  1px 0 black,
+     2px  1px 0 black;
+    
+  
+
+}
+
+div.A {
+
+  /*Designing the paragraph*/
+
+  border: 1px solid black;
+  width: 500px;
+  length:200px;
+  float: left;
+  margin: 10px;
+  padding: 50px;
+  position:relative;
+  left: 5%;
+  top:200px;
+  text-align: justify;
+  font-family: 'Gill Sans MT';
+  Font-size:18px;
+  background-color: rgba(187, 169, 153, 0.767);
+  z-index: -1; /*makes the layer go behind texts */
+  Border:solid;
+
+
+}
+
+.photos {
+    Float: left;
+    position: relative;
+    top: 650px;
+    right: 28%;
+    z-index: -1;
+    width: 400px;
+    border: 5px solid transparent; /* optional */
+    box-shadow: 0 0 15px rgba(0,0,0,0.5); 
+    padding: 10px;
+    text-align: center;
+
+} 
+
+div.B {
+  /*styling the text */
+
+  border: 1px solid black;
+  width: 400px;
+  length:200px;
+  float: right;
+  margin: 10px;
+  padding: 50px;
+  position:relative;
+  right: 10%;
+  top:100px;
+  text-align: justify;
+  font-family:'Gill Sans MT';
+  Font-size: 20px;
+  border: 1px solid black;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  z-index: -1; /*makes the text layer go behind other elements */
+  overflow: auto;
+
+}
+
+div.Extrapara {
+  border: 1px solid black;   /* outer div border */
+  width: 900px;
+  height: 100px;
+  float: left;
+  position: relative;
+  top: 600px;
+  left: 450px;
+  margin: 30px;
+  padding: 50px;
+  font-family: 'Gill Sans MT';
+  border:transparent;
+  box-shadow: 0 0 15px rgba(0,0,0,0.6);
+  font-size: 19px;
+  text-align: justify;
+  background-color: white;
+  font: rgb(230, 242, 250);
+  z-index:-1; /*makes the text layer go behind other elements */
+}
+
+
+div.C { 
+  border: 1px solid rgba(117, 94, 79, 0.521);
+  width: 300px;
+  height: 200px;               /* 'length' → 'height' */
+  float: right;                 /* align next to .G */ 
+  position: absolute;
+  top: 1300px;
+  right:65%;
+  margin: 10px;
+  padding: 40px;
+  text-align: left;
+  font-family: 'Gill Sans MT';
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+ background-color: rgba(175, 207, 255, 0.767);
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.C a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.C :hover {
+  color: #ffffff;             /* change color on hover */
+}
+
+div.D { 
+  border: 1px solid rgba(117, 94, 79, 0.521);
+  width: 300px;
+  height: 200px;               /* 'length' → 'height' */
+  float: right;                 /* align next to .G */
+   position: absolute;
+  top:1300px;
+  right:40%;
+  margin: 10px;
+  padding: 40px;
+  text-align: left;
+  font-family: 'Gill Sans MT';
+  font-size: 16px;
+  color: rgb(0, 0, 0);
+ background-color: rgba(175, 207, 255, 0.767);
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.D a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.D :hover {
+  color: #ffffff;             /* change color on hover */
+}
+
+div.E { 
+  border: 1px solid rgba(117, 94, 79, 0.521);
+  width: 300px;
+  height: 200px;               /* 'length' → 'height' */
+  float: right;                 /* align next to .G */
+  position: absolute;
+  top: 1300px;
+  right:15%;
+  margin: 10px;
+  padding: 40px;
+  text-align: left;
+  font-family: 'Gill Sans MT';
+  font-size: 15px;
+  color: rgb(0, 0, 0);
+ background-color: rgba(175, 207, 255, 0.767);
+  border: 2px solid black;
+  border-radius: 20px;
+}
+
+.E a {
+  color: #0f0f0f;             /* link text color */
+  text-decoration: none;      /* remove underline */
+  margin-left: 10px;          /* space between links */
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+.E :hover {
+  color: #ffffff;             /* change color on hover */
+}
+
+
+
+
